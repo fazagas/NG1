@@ -75,7 +75,7 @@ button:hover {
 
     <p>Вы дошли практически до конца</p>
 
-    <button onclick="window.location.href='http://192.168.1.1'">
+    <button onclick="window.location.href='https://fazagas.github.io/NG2/'">
         ДАЛЬШЕ →
     </button>
 </div>
